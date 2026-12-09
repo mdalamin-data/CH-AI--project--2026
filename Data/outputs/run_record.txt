@@ -1,0 +1,89 @@
+
+RUN DATE AND TIME
+2026-12-09T15:57:14.308641+01:00
+
+FILE PATH
+C:\Users\MD AL AMIN\Documents\Documents\MetObjects.csv
+
+FILE SIZE MB
+325.41606998443604
+
+FILE MODIFIED
+2026-12-09T14:58:35.623055
+
+ENCODING
+utf-8-sig
+
+PYTHON VERSION
+3.14.6 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:29:05) [MSC v.1942 64 bit (AMD64)]
+
+PANDAS VERSION
+3.0.3
+
+NUMEXPR VERSION
+2.14.1
+
+BOTTLENECK VERSION
+Not installed
+
+RECORDS READ
+503588
+
+VALID RECORDS
+503588
+
+COLUMNS
+54
+
+CHUNKS PROCESSED
+11
+
+CSV PARSE ERRORS
+0
+
+WRONG FIELD COUNTS
+0
+
+TOTAL FLAGGED
+0
+
+FIELD COUNT DISTRIBUTION
+{54: 503588}
+
+ASSUMPTIONS
+- The file is UTF-8 encoded.
+- The file is comma-delimited.
+- The first logical CSV record is the header.
+- Quoted fields may contain line breaks.
+- One logical CSV record is assumed to represent one object.
+- This assumption is not independently proven by CSV structure.
+- Empty strings and whitespace-only values are treated as empty for profiling.
+- Original values are not filled, renamed, reordered or modified.
+- Records with incorrect field counts are flagged and excluded from column profiling.
+- No random sampling is used.
+- The first 1,000 data records are tested before full processing.
+- The first ten raw records are compared before full processing.
+- Type guesses are heuristic and do not establish official data types.
+
+UNCERTAINTIES
+- Whether every logical record represents exactly one museum object.
+- Whether the header matches the official MetObjects schema.
+- Whether all date-like fields follow the date patterns tested.
+- Whether an absent local licence file means the dataset has no licence.
+- Whether the source dataset has changed since it was downloaded.
+- Whether malformed records require manual inspection.
+
+DECISIONS
+- Chunk size: 50,000 records.
+- Preliminary test: 1,000 records.
+- CSV parsing uses Python's csv.reader with strict parsing.
+- Pandas is used for column profiling and report generation.
+- Only structurally valid records are included in column profiles.
+- All flagged records retain their physical line ranges.
+- No network requests are made.
+
+LICENCE INSPECTION
+No recognised licence file was found in the local project root: C:\Users\MD AL AMIN\Documents\GitHub\CH-AI--project--2026
+
+FLAGGED RECORDS
+[]

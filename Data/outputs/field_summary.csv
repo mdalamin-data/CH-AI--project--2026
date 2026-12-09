@@ -1,0 +1,55 @@
+position,column_name,non_empty_count,empty_count,share_empty_percent,guessed_type,example_1,example_2,example_3
+1,Object Number,503588,0,0.0,text,1979.486.1,1980.264.5,67.265.9
+2,Is Highlight,503588,0,0.0,boolean-like,False,True,
+3,Is Timeline Work,503588,0,0.0,boolean-like,False,True,
+4,Is Public Domain,503588,0,0.0,boolean-like,False,True,
+5,Object ID,503588,0,0.0,number,1,2,3
+6,Gallery Number,45142,458446,91.04,text,706,724,741
+7,Department,503588,0,0.0,text,The American Wing,European Sculpture and Decorative Arts,Modern and Contemporary Art
+8,AccessionYear,499438,4150,0.82,text,1979,1980,1967
+9,Object Name,500978,2610,0.52,text,Coin,Peso,Centavos
+10,Title,475809,27779,5.52,text,One-dollar Liberty Head Coin,Ten-dollar Liberty Head Coin,Two-and-a-Half Dollar Coin
+11,Culture,210088,293500,58.28,text,Mexican,Guatemalan,American
+12,Period,91583,412005,81.81,text,Edo period (1615–1868),Qing dynasty (1644–1911),late Ming dynasty (1368–1644)
+13,Dynasty,23344,480244,95.36,text,Dynasty 26 or later,Late Dynasty 12–13,Dynasty 26
+14,Reign,11459,492129,97.72,text,reign of Amenhotep III,reign of Thutmose III - Amenhotep III,pontificate of Painedjem II or Psusennes III
+15,Portfolio,33428,470160,93.36,text,The Kitten's Christmas Tree,Les Vieilles Histoires,Quatre Lithographies (Four LIthographs)
+16,Constituent ID,303857,199731,39.66,number,16429,107,108
+17,Artist Role,303857,199731,39.66,text,Maker,Designer|Manufacturer,Designer|Maker
+18,Artist Prefix,143189,360399,71.57,text,Designed by|Manufactured by,Attributed to,Designed by|
+19,Artist Display Name,303857,199731,39.66,text,James Barton Longacre,Christian Gobrecht,Bela Lyon Pratt
+20,Artist Display Bio,262380,241208,47.9,text,"American, Delaware County, Pennsylvania 1794–1869 Philadelphia, Pennsylvania",1785–1844,1867–1917
+21,Artist Suffix,109141,394447,78.33,text,|,| |,or|
+22,Artist Alpha Sort,303705,199883,39.69,text,"Longacre, James Barton","Gobrecht, Christian","Pratt, Bela Lyon"
+23,Artist Nationality,274835,228753,45.42,text,American,American|American,French
+24,Artist Begin Date,266357,237231,47.11,text,1794,1785,1867
+25,Artist End Date,266172,237416,47.14,text,1869,1844,1917
+26,Artist Gender,113486,390102,77.46,text,|,|Female,||
+27,Artist ULAN URL,238935,264653,52.55,text,http://vocab.getty.edu/page/ulan/500011409,http://vocab.getty.edu/page/ulan/500077295,http://vocab.getty.edu/page/ulan/500095555
+28,Artist Wikidata URL,236153,267435,53.11,text,https://www.wikidata.org/wiki/Q3806459,https://www.wikidata.org/wiki/Q5109648,https://www.wikidata.org/wiki/Q4881787
+29,Object Date,490877,12711,2.52,text,1853,1901,1909–27
+30,Object Begin Date,503588,0,0.0,number,1853,1901,1909
+31,Object End Date,503588,0,0.0,number,1853,1901,1927
+32,Medium,496340,7248,1.44,text,Gold,Silver,Bronze or copper
+33,Dimensions,431440,72148,14.33,text,Dimensions unavailable,Diam. 11/16 in. (1.7 cm),Diam. 1/2 in. (1.3 cm)
+34,Credit Line,502736,852,0.17,text,"Gift of Heinz L. Stoppelmann, 1979","Gift of Heinz L. Stoppelmann, 1980","Gift of C. Ruxton Love Jr., 1967"
+35,Geography Type,60355,443233,88.02,text,Made in,Probably made in,Possibly made in|Possibly made in
+36,City,33360,470228,93.38,text,Philadelphia,Bristol,New York
+37,State,2682,500906,99.47,text,Staffordshire,Bristol,Montour County
+38,County,8266,495322,98.36,text,Staffordshire,Bristol,Montour County
+39,Country,76484,427104,84.81,text,Mexico,Guatemala,United States
+40,Region,31598,471990,93.73,text,New England,Midwest,Bohemia
+41,Subregion,22361,481227,95.56,text,Babylon (?) (modern Hillah),Babylon (modern Hillah),Borsippa (Birs Nimrud)
+42,Locale,15884,487704,96.85,text,Second Cache (Bab el-Gasus),near Unis pyramid,Tomb CC 24
+43,Locus,7526,496062,98.51,text,A.134,Tomb of Hekaemsaf,near entrance of tomb
+44,Excavation,16768,486820,96.67,text,"Egyptian Antiquities Service excavations, 1891","Barsanti excavations, 1903","Carnarvon/Carter excavations, 1910"
+45,River,2072,501516,99.59,text,Atrato River,Balsas River (?),Cauca River
+46,Classification,423473,80115,15.91,text,Ceramics-Porcelain,Ceramics-Pottery,Metalwork-Brass
+47,Rights and Reproduction,25480,478108,94.94,text,"© 2026 Artists Rights Society (ARS), New York",© Tao Lengyue,Estate of Xie Zhiliu
+48,Link Resource,503588,0,0.0,text,http://www.metmuseum.org/art/collection/search/1,http://www.metmuseum.org/art/collection/search/2,http://www.metmuseum.org/art/collection/search/3
+49,Object Wikidata URL,71278,432310,85.85,text,https://www.wikidata.org/wiki/Q116250677,https://www.wikidata.org/wiki/Q116373732,https://www.wikidata.org/wiki/Q83545838
+50,Metadata Date,503588,0,0.0,text,8/14/2024 4:52:51 AM,4/6/2021 4:41:04 AM,1/10/2024 4:57:19 AM
+51,Repository,503588,0,0.0,text,"Metropolitan Museum of Art, New York, NY",,
+52,Tags,189115,314473,62.45,text,Birds|Coins,Eagles|Men|Profiles,Abraham Lincoln|Men|Portraits
+53,Tags AAT URL,188724,314864,62.52,text,http://vocab.getty.edu/page/aat/300266506|http://vocab.getty.edu/page/aat/300037222,http://vocab.getty.edu/page/aat/300250049|http://vocab.getty.edu/page/aat/300025928|http://vocab.getty.edu/page/aat/300123319,http://vocab.getty.edu/page/ulan/500344436|http://vocab.getty.edu/page/aat/300025928|http://vocab.getty.edu/page/aat/300015637
+54,Tags Wikidata URL,189024,314564,62.46,text,https://www.wikidata.org/wiki/Q5113|https://www.wikidata.org/wiki/Q41207,https://www.wikidata.org/wiki/Q2092297|https://www.wikidata.org/wiki/Q8441|https://www.wikidata.org/wiki/Q4382010,https://www.wikidata.org/wiki/Q91|https://www.wikidata.org/wiki/Q8441|https://www.wikidata.org/wiki/Q134307
