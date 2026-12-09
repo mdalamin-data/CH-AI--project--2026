@@ -1,0 +1,47 @@
+TASK 2 - CULTURAL REPRESENTATION ANALYSIS
+============================================================
+Date and time: 2026-12-09T19:34:51+01:00
+Python version: 3.14.6
+Pandas version: 3.0.3
+Matplotlib version: 3.11.0
+Input path: C:\Users\MD AL AMIN\Documents\Documents\MetObjects.csv
+File size in bytes: 341223481
+File size in MB: 325.42
+Encoding: utf-8
+Number of columns: 54
+Preliminary test records: 1000
+Total records read: 503588
+Missing Culture values: 293500
+Non-missing Culture values: 210088
+Distinct cultures: 7652
+Records counted: 210088
+
+ASSUMPTIONS AND UNCERTAINTIES:
+- One CSV data record is assumed to represent one museum object.
+- Object ID uniqueness has not been verified by this analysis.
+- Culture values containing only whitespace are treated as missing.
+- Original non-empty Culture strings are preserved without trimming.
+- Percentages use non-missing Culture records as the denominator.
+- Culture names are not standardised or combined.
+- The first 1,000 records were tested before full processing.
+- CSV parsing errors stop the analysis rather than silently dropping records.
+- Culture frequency does not measure historical importance.
+- The museum collection does not represent all world cultural heritage.
+
+DECISIONS TAKEN:
+- Used pandas to read the CSV.
+- Used chunk processing to reduce memory use.
+- Used Counter to count culture values.
+- Used matplotlib to create the bar chart.
+- Did not use random sampling.
+- Did not modify the original dataset.
+- Stopped if output files already existed.
+
+FLAGGED OR EXCLUDED RECORDS:
+No records were intentionally excluded from the dataset.
+Whitespace-only Culture values were counted as missing.
+Malformed CSV input causes the run to stop.
+
+OUTPUT FILES:
+C:\Users\MD AL AMIN\Documents\GitHub\CH-AI--project--2026\NoteBbooks-1\outputs\culture_summary.csv
+C:\Users\MD AL AMIN\Documents\GitHub\CH-AI--project--2026\NoteBbooks-1\outputs\culture_top20.png
